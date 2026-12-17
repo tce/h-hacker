@@ -1,0 +1,1 @@
+This project looks at the citations for papers written by an author and tries to determine what it would take to level up their h-index.
